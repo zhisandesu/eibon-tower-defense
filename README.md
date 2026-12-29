@@ -1,63 +1,59 @@
 <div align="center">
   <img src="docs/images/game-icon.png" width="144" alt="异象大战伊波恩游戏图标" />
   <h1>异象大战伊波恩</h1>
-  <p><strong>v3.0 · 今天，也要守住这条街。</strong></p>
+  <p><strong>v7.4 · 今天，也要守住这条街。</strong></p>
   <p>《异环》非官方同人塔防游戏</p>
-  <p><a href="https://github.com/zhisandesu/eibon-tower-defense/releases/tag/v3.0.0">下载 3.0</a> · <a href="#游戏截图">游戏截图</a> · <a href="CHANGELOG.md">更新记录</a></p>
+  <p><a href="#下载与安装">下载与安装</a> · <a href="#游戏截图">游戏截图</a> · <a href="CHANGELOG.md">更新记录</a></p>
 </div>
 
-把熟悉的同事安排到街道上，用叠卡、属性环合与角色配合守住防线。飞行、重甲、护盾、幻象和海水各有应对方式；看准首领的预警，及时撤回与补位，也能靠操作渡过难关。
+挑十位同事，守住伊波恩门前的五条路。同一格能叠三层火力，可一旦断票钳盯上了前排，盾再厚也挡不住。趁它还没合钳，撤人，或者让白藏打断它。
 
-**22 位角色 · 33 个主线关卡 · 14 种首领 · 离线游玩**
+**25 位角色 · 34 个主线关卡 · 14 位主线首领 + 残虹独立挑战 · 离线游玩**
 
 ## 下载与安装
 
 | 平台 | 下载 | 使用方式 |
 | --- | --- | --- |
-| Windows 64 位 | [安装版 EXE](https://github.com/zhisandesu/eibon-tower-defense/releases/download/v3.0.0/Eibon-Tower-Defense-3.0.0-Windows-Setup.exe) | 下载后安装，桌面快捷方式启动 |
-| Windows 64 位 | [免安装 ZIP](https://github.com/zhisandesu/eibon-tower-defense/releases/download/v3.0.0/Eibon-Tower-Defense-3.0.0-Windows-x64.zip) | 完整解压，运行“异象大战伊波恩.exe” |
+| Windows 64 位 | [安装版 EXE · 7.4](https://github.com/zhisandesu/eibon-tower-defense/releases/download/v7.4.0/Eibon-Tower-Defense-7.4.0-Windows-Setup.exe) | 按向导安装，可能升级已有程序 |
+| Windows 64 位 | [免安装 ZIP · 7.4](https://github.com/zhisandesu/eibon-tower-defense/releases/download/v7.4.0/Eibon-Tower-Defense-7.4.0-Windows-x64.zip) | 完整解压到新目录，运行「异象大战伊波恩.exe」 |
 | Android 9 及以上 | [安卓 APK · 3.0.1 安装修复版](https://github.com/zhisandesu/eibon-tower-defense/releases/download/v3.0.0/Eibon-Tower-Defense-3.0.1-Android.apk) | 安装后横屏游玩，支持触屏拖放 |
 | Wallpaper Engine | [壁纸项目 ZIP](https://github.com/zhisandesu/eibon-tower-defense/releases/download/v3.0.0/Eibon-Tower-Defense-3.0.0-WallpaperEngine.zip) | 完整解压，在壁纸编辑器导入 index.html，开启鼠标交互 |
 
-下载包内置画面、音乐和动画，首次启动也不需要联网。Windows、安卓、网页和壁纸版分别在本机保存进度，存档不会跨平台同步。Windows 包暂未使用商业代码签名，安卓包使用原发行密钥签名。
+[7.4 发布说明](https://github.com/zhisandesu/eibon-tower-defense/releases/tag/v7.4.0) · [SHA-256 校验值](https://github.com/zhisandesu/eibon-tower-defense/releases/download/v7.4.0/SHA256SUMS.txt) · [3.0 旧版下载](https://github.com/zhisandesu/eibon-tower-defense/releases/tag/v3.0.0)。本次更新 Windows 版，安卓和壁纸版的游戏内容仍为 3.0。
 
-安卓 3.0.1 修复了旧 APK 的资源索引压缩错误，解决 Android 11 及以上拒绝安装的问题。游戏内容仍为 3.0；请重新下载新版 APK。包名与签名保持一致，已安装的版本可以直接覆盖更新并保留进度。
+离线包内置画面、音乐和动画。Windows 版未签名。想保留旧版程序，建议把免安装版解压到不同文件夹。新版本会尝试沿用本机旧版记录，进度单独保存。主线重排后，通关数可能变化。各平台之间不自动同步存档。
 
-安卓需要 Android 9+，系统 WebView 内核为 Chromium 80 或更新版本；旧手机请先在应用商店更新 Android 系统 WebView 或 Chrome。已在 Android 11 模拟器完成旧包拒装、新包安装、启动、编队、进入战斗与触屏部署测试，尚未进行实体手机测试。
+安卓 3.0.1 修复了旧 APK 在 Android 11 及以上的安装问题。需要 Android 9 及以上，系统 WebView 内核须为 Chromium 80 或更新版本。已在 Android 11 模拟器测试，尚未做真机测试。
 
 ## 可以怎么玩
 
-- **主线冒险**：从角色教学逐步进入精英与首领战，通关后招募同事。
-- **无尽加班**：持续迎接新波次，后期加入双首领组合；战斗中可快速补位。
-- **随机传送**：面对变化的战斗安排，尝试不同编队。
-- **自由试验**：全角色开放，可直接选择首领练习机制和三叠搭配。
+- **主线冒险**　边守街边招募队员。「推荐编队」会按本关敌人选人。
+- **无尽加班**　越往后越难，碰上两位首领一起出手，记得给前排留点补位的钱。
+- **随机传送**　看这一轮送来谁，临场调整阵容。
+- **自由试验**　全员可选。想练抢拍，选「音霸魔王 · 直接交锋」。想练躲刀，选「残虹 · 直接交锋」。
 
-把角色卡拖到格子上部署，同一格叠放相同角色可升到三叠。点击铲子进入连续撤回模式，点击空格、其他区域或再次点击铲子收起。战斗顶部可调倍速、暂停；Windows 按 F11 切换全屏。切到后台会暂停战斗，回来后点击继续。
+拖动角色卡上场，或先点卡、再点格子。数字 1 至 0 选卡，方向键选格，回车确认。C 收方斯，R 切换撤回，空格暂停，Windows 下按 F11 切换全屏。
 
-## 3.0 这次更新
+## 7.4 这次更新
 
-- 提高首领普攻和技能连段频率，双首领预警保持错开。
-- 重做海囚海水与跃击表现，半身潜游和全身跃起保持统一体型；海水持续 10 秒。
-- 修复海啸首次扫过干地不造成伤害的问题：现在直接造成浪击，积水格伤害再提高 35%。
-- 调整三叠数值、管家护盾和角色抗性，让针对性角色更有作用。
-- 补全连携、净化、破甲、环境保护等说明和反馈；伊洛伊周围满血时不再播放治疗动画。
-- 整理主线难度曲线、角色教学与精英配置；缩小战斗提示，简化首领血条。
-- 铲子支持连续撤回，加入明显的选中状态、鼠标图标和音效。
-- 新增 Windows 独立程序与安卓离线安装包，同步提供壁纸项目。
+- 重做了六只精英的动作。巨柜落锤时双爪握紧锤柄，断票钳的两片钳刃绕着铆钉合拢。按 L 打开「招式演示」，选「异象」就能逐只看。
+- 13 位首领的 16 招范围攻击换了演出。看地上的预警就知道哪些格子要挨打，命中时每格都有反馈。
+- 部分负面状态延长了 10%，单次最多增加 0.4 秒。处决倒计时仍是 3.4 秒，撤走被点名的队员，或在他前面同一路补一个人就能救下他。
+- Windows 包里附了「精英动作台.html」。用浏览器打开，能单独查看动作、骨骼和分件。
 
 ## 游戏截图
 
 **主菜单**
 
-![主菜单](docs/images/menu.jpg)
+![7.4 主菜单，主线冒险、无尽加班、随机传送和自由试验](docs/images/v74/menu.jpg)
 
 **战前编队与角色说明**
 
-![角色编队](docs/images/roster.jpg)
+![自由试验，选择残虹直接交锋，查看安魂曲的技能与本次编队](docs/images/v74/roster.jpg)
 
-**海囚战：海面与跃击范围示例**
+**音霸魔王 · 双声道**
 
-![海囚战实机画面](docs/images/whale.png)
+![音霸魔王在街道右侧放出双声道音浪](docs/images/v74/stereo.png)
 
 ## 壁纸版说明
 
@@ -65,8 +61,8 @@
 
 ## 开发与构建
 
-运行、测试和三平台构建方法见 [BUILD.md](BUILD.md)。资源校验清单位于 runtime-manifest.json。
+公开仓库中的 [BUILD.md](BUILD.md) 和 runtime-manifest.json 对应 3.0 系列。
 
 ## 作品说明
 
-本作是非官方、非商业同人创作，与《异环》官方无关联。角色与原作相关素材的权利属于相应权利人；部分视觉素材使用 AI 辅助制作。字体及运行框架的许可随文件保留，详见 [NOTICE.md](NOTICE.md)。
+本作是非官方、非商业同人创作，与《异环》官方无关联。角色与原作相关素材的权利属于相应权利人。部分视觉素材使用 AI 辅助制作。字体及运行框架的许可随文件保留，详见 [NOTICE.md](NOTICE.md)。
